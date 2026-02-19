@@ -15,4 +15,4 @@ Hier ist der der Gist Code:
 
 <br>
 
-<img href="https://pirix-tech.medium.com/embed-github-gist-in-medium-b9c9956f86dc">
+<img href="https://pirix-tech.medium.com/embed-github-gist-in-medium-b9c9956f86dc" width="150px">
