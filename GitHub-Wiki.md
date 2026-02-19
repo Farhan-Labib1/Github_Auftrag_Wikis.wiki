@@ -13,3 +13,6 @@ Hier ist der der Gist Code:
 
 [Gists](https://gist.githubusercontent.com/Farhan-Labib1/50eb9c13f6914680fca68a684bfa5735/raw/338c2a36c5e4d9aea423ff97dddef4ea377f0fad/gistfile1.txt)
 
+<br>
+
+![Gist Bild/Logo](https://pirix-tech.medium.com/embed-github-gist-in-medium-b9c9956f86dc)
