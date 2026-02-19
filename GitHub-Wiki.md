@@ -17,4 +17,5 @@ Hier ist der der Gist Code:
 
 
 <img width="1200" height="327" alt="Gist" src="https://github.com/user-attachments/assets/6f7514db-62b3-4b61-9058-bb90022baf60" />
+<legend><strong>Bildbeschreibung:</strong> Github Gist Bild/Logo</legend>
 
