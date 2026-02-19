@@ -15,4 +15,4 @@ Hier ist der der Gist Code:
 
 <br>
 
-![Gist Bild/Logo](C:/Daten/ZLI/GitHub_Wikis/Gist.png)
+![Gist Bild Logo](Gist.png)
